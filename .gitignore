@@ -21,3 +21,4 @@ wayfinder
 handoffs
 plan_improve*.md
 AGENTS.md
+!.plantuml-helpers-fork.code-workspace
